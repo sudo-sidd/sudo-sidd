@@ -1,17 +1,17 @@
 {
   "name": "cron",
-  "ageHours": 8851,
+  "ageHours": 8861,
   "createdAt": "2025-12-04T04:06:24.657065+00:00",
   "stats": {
-    "hunger": 48,
-    "mood": 65,
+    "hunger": 73,
+    "mood": 47,
     "energy": 100
   },
   "timestamps": {
     "lastFedAt": "2026-12-07T04:28:47.877237+00:00",
     "lastPlayedAt": "2026-07-26T17:22:17.632122+00:00",
     "lastPettedAt": "2026-08-06T14:15:59.081886+00:00",
-    "lastAutoUpdate": "2026-12-07T23:51:21.963240+00:00"
+    "lastAutoUpdate": "2026-12-08T09:50:32.461814+00:00"
   },
   "interactions": {
     "total": 166,
@@ -117,11 +117,11 @@
   },
   "state": {
     "currentAnimation": "wooper_idle.gif",
-    "status": "Happy"
+    "status": "Idle"
   },
   "decayCarry": {
-    "hunger": 0.4433061236114355,
-    "mood": 0.7413322146652774,
+    "hunger": 0.408930133333655,
+    "mood": 0.7165815016652779,
     "energy": 0.0
   },
   "lastInteraction": {
