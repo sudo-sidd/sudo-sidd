@@ -1,17 +1,17 @@
 {
   "name": "cron",
-  "ageHours": 8882,
+  "ageHours": 8896,
   "createdAt": "2025-12-04T04:06:24.657065+00:00",
   "stats": {
-    "hunger": 65,
-    "mood": 35,
-    "energy": 100
+    "hunger": 100,
+    "mood": 0,
+    "energy": 76
   },
   "timestamps": {
     "lastFedAt": "2026-12-07T04:28:47.877237+00:00",
     "lastPlayedAt": "2026-07-26T17:22:17.632122+00:00",
     "lastPettedAt": "2026-08-06T14:15:59.081886+00:00",
-    "lastAutoUpdate": "2026-12-09T06:12:02.931744+00:00"
+    "lastAutoUpdate": "2026-12-09T21:03:21.950323+00:00"
   },
   "interactions": {
     "total": 167,
@@ -116,13 +116,13 @@
     }
   },
   "state": {
-    "currentAnimation": "wooper_sad.gif",
-    "status": "Sad"
+    "currentAnimation": "wooper_crying.gif",
+    "status": "Crying"
   },
   "decayCarry": {
-    "hunger": 0.3050898069447676,
-    "mood": 0.7919731099986151,
-    "energy": 0.5735421911111143
+    "hunger": 0.4432971534725425,
+    "mood": 0.3578219258319493,
+    "energy": 0.3419948928888914
   },
   "lastInteraction": {
     "user": "sudo-sidd",
