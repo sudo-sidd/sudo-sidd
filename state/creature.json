@@ -1,27 +1,27 @@
 {
   "name": "cron",
-  "ageHours": 8873,
+  "ageHours": 8882,
   "createdAt": "2025-12-04T04:06:24.657065+00:00",
   "stats": {
-    "hunger": 100,
-    "mood": 11,
-    "energy": 81
+    "hunger": 65,
+    "mood": 35,
+    "energy": 100
   },
   "timestamps": {
     "lastFedAt": "2026-12-07T04:28:47.877237+00:00",
     "lastPlayedAt": "2026-07-26T17:22:17.632122+00:00",
     "lastPettedAt": "2026-08-06T14:15:59.081886+00:00",
-    "lastAutoUpdate": "2026-12-08T21:44:30.889631+00:00"
+    "lastAutoUpdate": "2026-12-09T06:12:02.931744+00:00"
   },
   "interactions": {
-    "total": 166,
+    "total": 167,
     "byUser": {
       "sudo-sidd": {
-        "count": 134,
-        "lastInteractionAt": "2026-12-07T04:28:47.877237+00:00",
-        "lastAction": "feed",
-        "streakDays": 2,
-        "lastActiveDay": "2026-12-07"
+        "count": 135,
+        "lastInteractionAt": "2026-12-09T05:59:31+00:00",
+        "lastAction": "github_activity",
+        "streakDays": 1,
+        "lastActiveDay": "2026-12-09"
       },
       "Syedha18": {
         "count": 1,
@@ -116,17 +116,17 @@
     }
   },
   "state": {
-    "currentAnimation": "wooper_crying.gif",
-    "status": "Crying"
+    "currentAnimation": "wooper_sad.gif",
+    "status": "Sad"
   },
   "decayCarry": {
-    "hunger": 0.15783833958365534,
-    "mood": 0.4152713491652804,
-    "energy": 0.03930125200000134
+    "hunger": 0.3050898069447676,
+    "mood": 0.7919731099986151,
+    "energy": 0.5735421911111143
   },
   "lastInteraction": {
     "user": "sudo-sidd",
-    "action": "feed",
-    "at": "2026-12-07T04:28:47.877237+00:00"
+    "action": "github_activity",
+    "at": "2026-12-09T05:59:31+00:00"
   }
 }
