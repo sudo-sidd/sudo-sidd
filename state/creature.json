@@ -1,17 +1,17 @@
 {
   "name": "cron",
-  "ageHours": 8909,
+  "ageHours": 8926,
   "createdAt": "2025-12-04T04:06:24.657065+00:00",
   "stats": {
     "hunger": 100,
     "mood": 0,
-    "energy": 56
+    "energy": 28
   },
   "timestamps": {
     "lastFedAt": "2026-12-07T04:28:47.877237+00:00",
     "lastPlayedAt": "2026-07-26T17:22:17.632122+00:00",
     "lastPettedAt": "2026-08-06T14:15:59.081886+00:00",
-    "lastAutoUpdate": "2026-12-10T09:34:14.736918+00:00"
+    "lastAutoUpdate": "2026-12-11T02:53:51.640363+00:00"
   },
   "interactions": {
     "total": 167,
@@ -20,8 +20,8 @@
         "count": 135,
         "lastInteractionAt": "2026-12-09T05:59:31+00:00",
         "lastAction": "github_activity",
-        "streakDays": 1,
-        "lastActiveDay": "2026-12-09"
+        "streakDays": 0,
+        "lastActiveDay": null
       },
       "Syedha18": {
         "count": 1,
@@ -120,9 +120,9 @@
     "status": "Crying"
   },
   "decayCarry": {
-    "hunger": 0.7299545111114298,
-    "mood": 0.9018107549986141,
-    "energy": 0.36545560177778214
+    "hunger": 0.047248570139210244,
+    "mood": 0.8825636258319562,
+    "energy": 0.08852379955556344
   },
   "lastInteraction": {
     "user": "sudo-sidd",
