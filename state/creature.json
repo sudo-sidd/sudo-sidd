@@ -1,6 +1,6 @@
 {
   "name": "cron",
-  "ageHours": 9390,
+  "ageHours": 9397,
   "createdAt": "2025-12-04T04:06:24.657065+00:00",
   "stats": {
     "hunger": 100,
@@ -11,7 +11,7 @@
     "lastFedAt": "2026-12-07T04:28:47.877237+00:00",
     "lastPlayedAt": "2026-07-26T17:22:17.632122+00:00",
     "lastPettedAt": "2026-08-06T14:15:59.081886+00:00",
-    "lastAutoUpdate": "2026-12-30T10:43:09.715287+00:00"
+    "lastAutoUpdate": "2026-12-30T18:05:38.403211+00:00"
   },
   "interactions": {
     "total": 167,
@@ -120,9 +120,9 @@
     "status": "Fainted"
   },
   "decayCarry": {
-    "hunger": 0.6014672673614321,
-    "mood": 0.3476260624986338,
-    "energy": 0.8458901094578015
+    "hunger": 0.03805610347254529,
+    "mood": 0.47153266583196896,
+    "energy": 0.02583179496891308
   },
   "lastInteraction": {
     "user": "sudo-sidd",
